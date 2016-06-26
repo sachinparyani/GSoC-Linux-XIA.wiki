@@ -1,5 +1,3 @@
-#Linux XIA list hashtable API description#
-
 Before checking the description, it is important to know the data structures involved. Here are the data structures involved with the Linux XIA list hash table:
 
 `struct list_fib_xid {`
